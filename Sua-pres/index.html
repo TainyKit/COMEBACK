@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makima Teaser</title>
+  <meta
+    name="description"
+    content="Анимированная презентация карточки для GitHub Pages с кинематографичным reveal."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;800&family=Unbounded:wght@500;700;900&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="background-bloom" aria-hidden="true"></div>
+    <div class="background-grid" aria-hidden="true"></div>
+
+    <div class="embers" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <main class="stage" aria-live="polite">
+      <section class="intro-layer" id="introLayer">
+        <div class="text-batches" id="textBatches"></div>
+
+        <div class="counter-block" id="counterBlock" aria-hidden="true">
+          <div class="counter-label" id="counterLabel"></div>
+          <div class="counter-value-wrap">
+            <span class="counter-prefix" id="counterPrefix"></span>
+            <span class="counter-value" id="counterValue">0</span>
+            <span class="counter-suffix" id="counterSuffix"></span>
+          </div>
+          <div class="counter-footnote" id="counterFootnote"></div>
+        </div>
+      </section>
+
+      <section class="reveal-layer" id="revealLayer" aria-hidden="true">
+        <div class="reveal-rings" aria-hidden="true"></div>
+        <div class="card-spotlight" aria-hidden="true"></div>
+
+        <div class="card-stage">
+          <img
+            class="card-image"
+            id="cardImage"
+            src="assets/card.png"
+            alt="Карточка Макима"
+          >
+        </div>
+
+        <div class="card-copy">
+          <div class="card-name" id="cardName">МАКИМА</div>
+          <div class="card-tagline" id="cardTagline">ЕЁ ПЕРВАЯ ЛИМИТКА</div>
+        </div>
+      </section>
+
+      <section class="ending-layer" id="endingLayer" aria-hidden="true">
+        <div class="ending-title">СКОРО</div>
+        <div class="ending-subtitle">Май 2026</div>
+      </section>
+    </main>
+  </div>
+
+  <noscript>
+    <div class="noscript-note">
+      Для показа презентации нужен JavaScript.
+    </div>
+  </noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
